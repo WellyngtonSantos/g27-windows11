@@ -30,7 +30,7 @@ O teste final olha o ID do aparelho: `VID_046D&PID_C29B` = modo nativo completo;
 - **Desligar a Integridade de Memória reduz a segurança do PC.** Para religar: Segurança do Windows → Segurança do dispositivo → Isolamento de núcleo.
 - Mouse e teclado Logitech que usam o G HUB continuam funcionando. Feche o G HUB antes de jogar com o G27.
 - O script cria a pasta `C:\ProgramData\G27Fix` e uma tarefa agendada temporária (`G27Fix-Etapa2`), que se apaga sozinha na etapa 2.
-- O script ainda **não foi testado com um G27 conectado num Windows 11 real**. Se funcionou ou deu problema com você, abra uma [issue](../../issues).
+- ✅ **Testado e funcionando** num PC real com Windows 11 e G27 (dez/2026). Se funcionou ou deu problema com você, conta numa [issue](../../issues): ajuda a cobrir outras configurações.
 
 ## Como funciona por dentro
 
